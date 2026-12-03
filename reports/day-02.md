@@ -17,7 +17,7 @@
 - [x] Коммит сделан, таблица трассировки — в отчёте
 
 ## 3. Артефакты (файлы, ссылки, коммиты)
-uml/use-case.drawio . uml/use-case.drawio.png . uml/use-case.drawio.svg, коммит b1f5c6d "feat: use-case diagram", таблица трассировки в отчёте.  https://github.com/alenaedenorog-ops/de-prep-2027/tree/04744078d1feff9bad5c7b1b2a99e9c08995a728/de-prep-2027
+uml/use-case.drawio . uml/use-case.drawio.png . uml/use-case.drawio.svg, коммит b1f5c6d "feat: use-case diagram", таблица трассировки в отчёте.  https://github.com/alenaedenorog-ops/de-prep-2027.git
 
 ## 4. Самооценка
 10 / 10 (самооценка темы)
