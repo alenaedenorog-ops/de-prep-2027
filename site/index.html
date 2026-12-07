@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Языковой портал — школа иностранных языков</title>
+  <meta name="description" content="Школа иностранных языков «Языковой портал»: английский, китайский, итальянский и испанский онлайн.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Montserrat:wght@700;800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo"><span class="logo__mark">Я</span>Языковой портал</a>
+      <nav class="nav" aria-label="Основное меню">
+        <a href="index.html" class="nav__link" aria-current="page">Главная</a>
+        <a href="courses.html" class="nav__link">Курсы</a>
+        <a href="signup.html" class="btn btn--primary">Записаться</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <section class="hero" aria-labelledby="hero-title">
+        <span class="hero__circle hero__circle--1"></span>
+        <span class="hero__circle hero__circle--2"></span>
+        <div class="hero__text">
+          <h1 id="hero-title">Говорите с миром на его языке</h1>
+          <p>Школа иностранных языков «Языковой портал»: английский, китайский, итальянский и испанский.</p>
+          <a href="signup.html" class="btn btn--accent">Записаться на бесплатный урок</a>
+        </div>
+        <div class="hero__card">
+          <strong>Группы 6-8 человек</strong>
+          <span>или индивидуально</span>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="benefits-title">
+        <h2 class="section__title" id="benefits-title">Преимущества школы</h2>
+        <div class="row g-4">
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card benefit h-100">
+              <div class="benefit__head"><span class="benefit__num">1</span><h3>Опытные педагоги</h3></div>
+              <p>Курсы ведут квалифицированные педагоги, многие из которых имеют опыт работы за рубежом или являются носителями языка.</p>
+            </article>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card benefit h-100">
+              <div class="benefit__head"><span class="benefit__num">2</span><h3>Удобный график</h3></div>
+              <p>Возможность выбора удобного графика занятий в группах с комфортной наполняемостью (6-8 человек) или заниматься индивидуально.</p>
+            </article>
+          </div>
+          <div class="col-12 col-md-12 col-lg-4">
+            <article class="card benefit h-100">
+              <div class="benefit__head"><span class="benefit__num">3</span><h3>Без скрытых платежей</h3></div>
+              <p>Отсутствие скрытых платежей, гибкая система скидок.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="reviews-title">
+        <h2 class="section__title" id="reviews-title">Отзывы наших учеников</h2>
+        <div class="card slider" id="slider" role="region" aria-label="Отзывы учеников">
+          <div class="d-flex align-items-center gap-3">
+            <button class="arrow" type="button" data-dir="-1" aria-label="Предыдущий отзыв">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M15 5l-7 7 7 7"/></svg>
+            </button>
+            <div class="slider__viewport">
+              <div class="slider__track">
+                <figure class="slide">
+                  <div class="slide__avatar" aria-hidden="true">АС</div>
+                  <div>
+                    <div class="slide__name">Анна Смирнова</div>
+                    <div class="slide__course">Английский язык</div>
+                    <p class="slide__text">Занимаюсь второй месяц: группа небольшая, преподаватель объясняет понятно. К разговору привыкла уже на третьем занятии.</p>
+                  </div>
+                </figure>
+                <figure class="slide">
+                  <div class="slide__avatar" aria-hidden="true">ДК</div>
+                  <div>
+                    <div class="slide__name">Дмитрий Кузнецов</div>
+                    <div class="slide__course">Китайский язык</div>
+                    <p class="slide__text">Выбрал комфортный тариф — удобно, что можно переносить уроки. Преподаватель следит за произношением и тонами.</p>
+                  </div>
+                </figure>
+                <figure class="slide">
+                  <div class="slide__avatar" aria-hidden="true">ЕП</div>
+                  <div>
+                    <div class="slide__name">Елена Петрова</div>
+                    <div class="slide__course">Итальянский язык</div>
+                    <p class="slide__text">Готовилась к поездке по Италии. Через месяц уже спокойно заказывала еду и спрашивала дорогу. Скрытых платежей не было.</p>
+                  </div>
+                </figure>
+              </div>
+            </div>
+            <button class="arrow" type="button" data-dir="1" aria-label="Следующий отзыв">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 5l7 7-7 7"/></svg>
+            </button>
+          </div>
+          <div class="dots d-flex justify-content-center gap-2 mt-3" role="group" aria-label="Выбор отзыва">
+            <button class="dot" type="button" aria-label="Отзыв 1" aria-current="true"></button>
+            <button class="dot" type="button" aria-label="Отзыв 2"></button>
+            <button class="dot" type="button" aria-label="Отзыв 3"></button>
+          </div>
+        </div>
+      </section>
+
+      <div class="to-courses"><a href="courses.html" class="btn btn--primary">Смотреть курсы</a></div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="row gy-4">
+        <div class="col-12 col-lg-6">
+          <div class="footer__brand">Языковой портал</div>
+          <div class="footer__sub">Школа иностранных языков</div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-3">
+          <h3 class="footer__title">Контакты</h3>
+          <address class="footer__address">
+            Адрес: г. Москва, ул. Лесная, 12<br>
+            Телефон: <a href="tel:+74951203040">+7(495)-120-30-40</a><br>
+            E-mail: <a href="mailto:hello@langportal.ru">hello@langportal.ru</a>
+          </address>
+        </div>
+        <div class="col-12 col-md-6 col-lg-3">
+          <h3 class="footer__title">Навигация</h3>
+          <ul class="footer__list">
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="courses.html">Курсы</a></li>
+            <li><a href="signup.html">Записаться на урок</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="footer__copy">© 2026 Языковой портал</p>
+    </div>
+  </footer>
+  <script src="js/slider.js"></script>
+</body>
+</html>
+
