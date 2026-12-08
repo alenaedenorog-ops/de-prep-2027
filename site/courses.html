@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Курсы — Языковой портал</title>
+  <meta name="description" content="Курсы английского, китайского, итальянского и испанского языков и калькулятор стоимости.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Montserrat:wght@700;800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo"><span class="logo__mark">Я</span>Языковой портал</a>
+      <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+      <nav class="nav" id="nav" aria-label="Основное меню">
+        <a href="index.html" class="nav__link">Главная</a>
+        <a href="courses.html" class="nav__link" aria-current="page">Курсы</a>
+        <a href="signup.html" class="btn btn--primary">Записаться</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <div class="page-title">
+        <h1>Курсы</h1>
+        <p>Актуальные курсы школы и примерная стоимость занятия</p>
+      </div>
+
+      <section class="courses" aria-label="Список курсов">
+        <article class="card course">
+          <div class="course__imgwrap"><img class="course__img" src="img/english.jpg" width="900" height="600" alt="Английский язык" loading="lazy"></div>
+          <h3>Английский язык</h3>
+          <p class="course__price">от 500 руб.</p>
+          <p class="course__desc">Интенсивный онлайн курс, который подходит взрослым людям любого возраста, желающим говорить бегло на самом популярном языке мира.</p>
+          <a href="signup.html?course=english" class="btn btn--primary">Записаться</a>
+        </article>
+        <article class="card course">
+          <div class="course__imgwrap"><img class="course__img" src="img/chinese.jpg" width="900" height="563" alt="Китайский язык" loading="lazy"></div>
+          <h3>Китайский язык</h3>
+          <p class="course__price">от 700 руб.</p>
+          <p class="course__desc">Интенсивный онлайн курс, который подходит людям любого возраста, желающим свободно общаться на одном из самых перспективных языков мира.</p>
+          <a href="signup.html?course=chinese" class="btn btn--primary">Записаться</a>
+        </article>
+        <article class="card course">
+          <div class="course__imgwrap"><img class="course__img" src="img/italian.jpg" width="900" height="600" alt="Итальянский язык" loading="lazy"></div>
+          <h3>Итальянский язык</h3>
+          <p class="course__price">от 650 руб.</p>
+          <p class="course__desc">Курс для людей, отправляющихся в путешествие по Италии, Швейцарии, Сан-Марино или Ватикану. Владея итальянским языком, Вы всегда сможете сориентироваться в сложных ситуациях во время туристической поездки и будете чувствовать себя уверенно.</p>
+          <a href="signup.html?course=italian" class="btn btn--primary">Записаться</a>
+        </article>
+        <article class="card course">
+          <div class="course__imgwrap"><img class="course__img" src="img/spanish.jpg" width="900" height="600" alt="Испанский язык" loading="lazy"></div>
+          <h3>Испанский язык</h3>
+          <p class="course__price">от 600 руб.</p>
+          <p class="course__desc">Интенсивный курс онлайн обучения для тех, кто желает разговаривать на иностранном языке свободно и без акцента.</p>
+          <a href="signup.html?course=spanish" class="btn btn--primary">Записаться</a>
+        </article>
+      </section>
+
+      <section class="section" aria-labelledby="calc-title">
+        <h2 class="section__title" id="calc-title">Калькулятор стоимости</h2>
+        <div class="card calc">
+          <div class="calc__fields">
+            <div class="field">
+              <label for="calc-lang">Язык курса</label>
+              <select class="control" id="calc-lang">
+                <option value="english">Английский язык</option>
+                <option value="chinese" selected>Китайский язык</option>
+                <option value="italian">Итальянский язык</option>
+                <option value="spanish">Испанский язык</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="calc-duration">Продолжительность занятия</label>
+              <select class="control" id="calc-duration">
+                <option value="45">45 минут</option>
+                <option value="60" selected>60 минут</option>
+                <option value="90">90 минут</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="calc-count">Количество занятий (от 8 до 15)</label>
+              <div class="stepper">
+                <button type="button" id="count-minus" aria-label="Уменьшить количество занятий">−</button>
+                <input type="number" id="calc-count" value="10" min="8" max="15" step="1" inputmode="numeric">
+                <button type="button" id="count-plus" aria-label="Увеличить количество занятий">+</button>
+              </div>
+            </div>
+            <fieldset class="tariffs">
+              <legend>Тариф</legend>
+              <div class="tariffs__grid">
+                <label class="tariff"><input type="radio" name="tariff" value="0"><span class="tariff__box"><span class="tariff__title"><span class="tariff__radio"></span>Выгодный</span><span class="tariff__desc">Дешевле, но без отмен и переносов.</span></span></label>
+                <label class="tariff"><input type="radio" name="tariff" value="1" checked><span class="tariff__box"><span class="tariff__title"><span class="tariff__radio"></span>Комфортный</span><span class="tariff__desc">Дороже, но можно отменять уроки.</span></span></label>
+                <label class="tariff"><input type="radio" name="tariff" value="2"><span class="tariff__box"><span class="tariff__title"><span class="tariff__radio"></span>Усиленный</span><span class="tariff__desc">Избранные преподаватели и сопровождение методиста.</span></span></label>
+              </div>
+            </fieldset>
+            <p class="calc__note">Стоимость = цена за занятие (язык × тариф) × количество занятий</p>
+          </div>
+          <div class="calc__result" aria-live="polite">
+            <div class="calc__label">Примерная стоимость</div>
+            <div class="calc__total" id="calc-total">7 600 ₽</div>
+            <div class="calc__formula" id="calc-formula">760 руб. × 10 занятий</div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="row gy-4">
+        <div class="col-12 col-lg-6">
+          <div class="footer__brand">Языковой портал</div>
+          <div class="footer__sub">Школа иностранных языков</div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-3">
+          <h3 class="footer__title">Контакты</h3>
+          <address class="footer__address">
+            Адрес: г. Москва, ул. Лесная, 12<br>
+            Телефон: <a href="tel:+74951203040">+7(495)-120-30-40</a><br>
+            E-mail: <a href="mailto:hello@langportal.ru">hello@langportal.ru</a>
+          </address>
+        </div>
+        <div class="col-12 col-md-6 col-lg-3">
+          <h3 class="footer__title">Навигация</h3>
+          <ul class="footer__list">
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="courses.html">Курсы</a></li>
+            <li><a href="signup.html">Записаться на урок</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="footer__copy">© 2026 Языковой портал</p>
+    </div>
+  </footer>
+  <script src="js/menu.js"></script>
+</body>
+</html>
