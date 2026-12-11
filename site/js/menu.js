@@ -2,7 +2,7 @@
   'use strict';
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  /* ---- мобильное меню ---- */
+
   var burger = document.querySelector('.burger');
   var nav = document.getElementById('nav');
   if (burger && nav) {
@@ -16,7 +16,7 @@
     });
   }
 
-  /* ---- появление блоков при прокрутке ---- */
+ 
   var items = document.querySelectorAll('.reveal');
   if ('IntersectionObserver' in window && !reduce) {
     var io = new IntersectionObserver(function (entries) {
@@ -29,7 +29,7 @@
     items.forEach(function (el) { el.classList.add('is-visible'); });
   }
 
-  /* ---- слайдер отзывов ---- */
+
   var slider = document.getElementById('slider');
   if (slider) {
     var track = slider.querySelector('.slider__track');
@@ -72,7 +72,7 @@
     go(0); restart();
   }
 
-  /* ---- калькулятор стоимости ---- */
+ 
   var total = document.getElementById('calc-total');
   if (total) {
     var PRICE_BY_DURATION = {

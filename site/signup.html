@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Запись на бесплатный урок — Языковой портал</title>
+  <meta name="description" content="Запишитесь на бесплатный урок в школе иностранных языков «Языковой портал».">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo"><span class="logo__mark">Я</span>Языковой портал</a>
+      <button class="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+      <nav class="nav" id="nav" aria-label="Основное меню">
+        <a href="index.html" class="nav__link">Главная</a>
+        <a href="courses.html" class="nav__link">Курсы</a>
+        <a href="signup.html" class="btn btn--primary" aria-current="page">Записаться</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <div class="signup">
+        <section class="signup__info" aria-label="О бесплатном уроке">
+          <span class="hero__circle hero__circle--1"></span>
+          <h1>Запишитесь на бесплатный урок</h1>
+          <p>Оставьте заявку — мы свяжемся с вами и подберём удобное время и формат занятий.</p>
+          <ul>
+            <li>Квалифицированные педагоги</li>
+            <li>Группы 6-8 человек или индивидуально</li>
+            <li>Без скрытых платежей</li>
+          </ul>
+        </section>
+
+        <section class="card form-card" aria-labelledby="form-title">
+          <div id="form-wrap">
+            <h2 id="form-title">Запись на бесплатный урок</h2>
+            <form class="form" id="signup-form" novalidate>
+              <div class="field" data-field="full_name">
+                <label for="full_name">ФИО</label>
+                <input class="control" type="text" id="full_name" name="full_name" placeholder="Иванов Иван Иванович" autocomplete="name" aria-describedby="full_name-error">
+                <div class="field__error" id="full_name-error" role="alert"></div>
+              </div>
+              <div class="field" data-field="phone">
+                <label for="phone">Телефон</label>
+                <input class="control" type="tel" id="phone" name="phone" placeholder="+7(XXX)-XXX-XX-XX" autocomplete="tel" inputmode="tel" aria-describedby="phone-error">
+                <div class="field__error" id="phone-error" role="alert"></div>
+              </div>
+              <div class="field" data-field="email">
+                <label for="email">Адрес электронной почты</label>
+                <input class="control" type="email" id="email" name="email" placeholder="name@example.ru" autocomplete="email" aria-describedby="email-error">
+                <div class="field__error" id="email-error" role="alert"></div>
+              </div>
+              <div class="field" data-field="course_id">
+                <label for="course_id">Курс</label>
+                <select class="control" id="course_id" name="course_id" aria-describedby="course_id-error">
+                  <option value="">Выберите курс</option>
+                  <option value="1" data-key="english">Английский язык</option>
+                  <option value="2" data-key="chinese">Китайский язык</option>
+                  <option value="3" data-key="italian">Итальянский язык</option>
+                  <option value="4" data-key="spanish">Испанский язык</option>
+                </select>
+                <div class="field__error" id="course_id-error" role="alert"></div>
+              </div>
+              <div class="field" data-field="consent">
+                <label class="check"><input type="checkbox" id="consent" name="consent" aria-describedby="consent-error"><span>Согласен(на) на обработку персональных данных</span></label>
+                <div class="field__error" id="consent-error" role="alert"></div>
+              </div>
+              <div class="form__status form__status--error" id="form-status" role="alert" hidden></div>
+              <button type="submit" class="btn btn--primary btn--block" id="submit-btn">Записаться</button>
+            </form>
+          </div>
+          <div class="success" id="success" hidden>
+            <div class="success__icon" aria-hidden="true">✓</div>
+            <h2>Заявка отправлена!</h2>
+            <p>Спасибо! Мы свяжемся с вами в ближайшее время, чтобы уточнить детали бесплатного урока.</p>
+            <a href="courses.html" class="btn btn--ghost">Смотреть курсы</a>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div>
+        <div class="footer__brand">Языковой портал</div>
+        <p class="footer__sub">Школа иностранных языков</p>
+      </div>
+      <div>
+        <h2 class="footer__title">Контакты</h2>
+        <ul class="footer__list">
+          <li>Адрес: г. Москва, ул. Лесная, 12</li>
+          <li>Телефон: <a href="tel:+74951203040">+7(495)-120-30-40</a></li>
+          <li>E-mail: <a href="mailto:hello@langportal.ru">hello@langportal.ru</a></li>
+        </ul>
+      </div>
+      <nav aria-label="Навигация в подвале">
+        <h2 class="footer__title">Навигация</h2>
+        <ul class="footer__list">
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="courses.html">Курсы</a></li>
+          <li><a href="signup.html">Записаться на урок</a></li>
+        </ul>
+      </nav>
+    </div>
+    <p class="footer__copy">© 2026 Языковой портал</p>
+  </div>
+</footer>
+  <script src="js/main.js"></script>
+  <script src="js/signup.js"></script>
+</body>
+</html>
